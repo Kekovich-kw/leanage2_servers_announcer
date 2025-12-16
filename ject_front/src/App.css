@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+    background: rgba(13,13,13,0.8);
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}

@@ -1,0 +1,17 @@
+{
+    "banners": [
+        {
+            "file": "banner.webp",
+            "url": ""
+        },
+        {
+            "file": "header_desktop.webp",
+            "url": ""
+        },
+        {
+            "file": "header_mobile.webp",
+            "url": ""
+        }
+    ],
+    "interval": 7
+}

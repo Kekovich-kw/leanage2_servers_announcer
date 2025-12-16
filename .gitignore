@@ -1,0 +1,41 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+pip-wheel-metadata/
+
+# Node
+node_modules/
+build/
+dist/
+
+# Envs
+.env
+*.env
+
+# Databases
+*.db
+
+# Docker
+*.tar
+docker-compose.override.yml
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Project configs
+servers.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+static/*
+!static/.gitkeep

@@ -1,0 +1,50 @@
+
+
+.picture {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    top: calc(var(--spacing) * 20);
+    height: 60vh;
+    width: 100%;
+    left: 0;
+}
+
+.picture::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 5%; 
+    background: linear-gradient(to top, rgba(13,13,13,1) 60%, transparent 100%);
+    z-index: 0; 
+    pointer-events: none; 
+}
+
+.title-block, .servers_container {
+    width: 75%;
+}
+
+@media (max-width: 1424px) {
+    .title-block, .servers_container {
+        width: 90%;
+    }
+    
+}
+
+@media (max-width: 768px) {
+    .picture {
+        height: 60vh;
+    }
+    .picture::after {
+        height: 5%;
+    }
+    .servers_container {
+        width: 90%;
+    }
+    .title-block {
+        margin-top: 75vh;
+    }
+}

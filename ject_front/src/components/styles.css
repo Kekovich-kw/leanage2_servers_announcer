@@ -1,0 +1,150 @@
+
+
+.nav_buttons {
+    display: flex;
+}
+
+.nav_burger {
+    display: none;
+}
+
+.filter_panel {
+    display: flex;
+}
+
+.filters_mobile {
+    display: none;
+}
+
+.s_name_top {
+    font-size: 1rem;
+}
+.s_name_vip {
+    font-size: 0.9rem;
+}
+.s_name_default {
+    font-size: 0.8rem;
+}
+.banner {
+    width: 320px;
+    height: 500px;
+}
+
+@media (max-width: 1440px) {
+    .s_name_top {
+        font-size: 0.8rem;
+    }
+    .s_name_vip {
+        font-size: 0.6rem;
+    }
+    .s_name_default {
+        font-size: 0.5rem;
+    }
+
+    .icon {
+        height: 20px;
+    }
+
+    .attributes {
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .s_name_top {
+        font-size: 0.7rem;
+    }
+    .s_name_vip {
+        font-size: 0.6rem;
+    }
+    .s_name_default {
+        font-size: 0.5rem;
+    }
+    .attributes {
+        font-size: 0.7rem;
+    }
+    .banner {
+        width: 240px;
+        height: 360px
+    }
+
+    .nav_buttons {
+        display: none;
+    }
+    .nav_burger {
+        display: flex;
+        position: fixed;
+        right: 10%;
+        top:20px;
+    }
+    .filter_panel {
+        display: none;
+    }
+    .g_servers_container {
+        width: 100%;
+    }
+    .filters_mobile {
+        display: inline;
+        position: fixed;
+        color: #fff;
+        background-color: #6200ff;
+        padding: 10px;
+        right: 0;
+        top: 150px;
+        border-bottom-left-radius: 10px;
+        border-top-left-radius: 10px;
+    }
+
+    .mobile-filter-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.7);
+        display: flex;
+        justify-content: flex-end;
+        z-index: 1000;
+    }
+
+    .mobile-filter-panel {
+        width: 80%;
+        max-width: 300px;
+        height: 100%;
+        background-color: #1c1c2b;
+        padding: 20px;
+        overflow-y: auto;
+        position: relative;
+        box-shadow: -2px 0 10px rgba(0, 0, 0, 0.5);
+    }
+
+        /* Шапка и крестик */
+    .mobile-filter-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+        color: white;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    .close-button {
+        background: transparent;
+        border: none;
+        color: #fff;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+        /* Кнопка-слайдер */
+    .filters_mobile-button {
+        font-size: 24px;
+        font-weight: bold;
+        border: none;
+        color: white;
+        background-color: #6200ff;
+        border-radius: 10px 0 0 10px;
+        cursor: pointer;
+    }   
+}
